@@ -553,7 +553,7 @@ document.addEventListener('DOMContentLoaded', () => {
   backToTopBtn.setAttribute('aria-label', 'Scroll to top');
   backToTopBtn.title = 'Back to top';
   backToTopBtn.innerHTML =
-    '<svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 3.5 4.5 12 9 12 9 20.5 15 20.5 15 12 19.5 12 12 3.5" fill="currentColor" stroke="#000000" stroke-width="1" stroke-linejoin="round"></polygon></svg>';
+    '<svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 3.5 4.5 12 9 12 9 20.5 15 20.5 15 12 19.5 12 12 3.5" fill="currentColor"></polygon></svg>';
   backToTopBtn.addEventListener('click', () => {
     window.scrollTo({ top: 0, behavior: prefersReducedMotion ? 'auto' : 'smooth' });
   });

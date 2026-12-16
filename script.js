@@ -37,10 +37,9 @@ document.addEventListener('DOMContentLoaded', () => {
     '.card, .stat-box, .quote-callout, .credit-box, .portrait-figure, .htl-panel, .table-wrapper'
   );
 
-  if (revealTargets.length > 0) {
-    revealTargets.forEach((el, idx) => {
+    if (revealTargets.length > 0) {
+    revealTargets.forEach((el) => {
       el.setAttribute('data-reveal', '');
-      el.style.transitionDelay = `${Math.min((idx % 3) * 60, 120)}ms`;
     });
 
     if (prefersReducedMotion || !('IntersectionObserver' in window)) {
@@ -55,7 +54,7 @@ document.addEventListener('DOMContentLoaded', () => {
             }
           });
         },
-        { threshold: 0.08 }
+        { threshold: 0.02, rootMargin: '40px 0px' }
       );
 
       revealTargets.forEach((el) => revealObserver.observe(el));
@@ -462,15 +461,10 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   const navigateWithSlide = (targetHref, dir = 'next') => {
-    if (prefersReducedMotion || !mainEl) {
-      window.location.href = targetHref;
-      return;
+    if (!prefersReducedMotion) {
+      sessionStorage.setItem('slideDir', dir);
     }
-    sessionStorage.setItem('slideDir', dir);
-    mainEl.classList.add(dir === 'prev' ? 'page-sliding-out-prev' : 'page-sliding-out-next');
-    setTimeout(() => {
-      window.location.href = targetHref;
-    }, 200);
+    window.location.href = targetHref;
   };
 
   const isFirstPage = currentPageIndex === 0;

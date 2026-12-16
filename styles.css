@@ -785,17 +785,6 @@ main {
   scrollbar-width: thin;
 }
 
-.htl-track::before {
-  content: "";
-  position: absolute;
-  top: 1.15rem;
-  left: 2rem;
-  right: 2rem;
-  height: 2px;
-  background: var(--rule-hairline);
-  z-index: 0;
-}
-
 .htl-node {
   position: relative;
   z-index: 1;
@@ -814,6 +803,25 @@ main {
   color: var(--ink-secondary);
   font-family: var(--font-sans);
   transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.htl-node::before {
+  content: "";
+  position: absolute;
+  top: calc(0.25rem + 8px);
+  left: -0.4rem;
+  right: -0.4rem;
+  height: 2px;
+  background: var(--rule-hairline);
+  z-index: -1;
+}
+
+.htl-node:first-child::before {
+  left: 50%;
+}
+
+.htl-node:last-child::before {
+  right: 50%;
 }
 
 .htl-node:hover {

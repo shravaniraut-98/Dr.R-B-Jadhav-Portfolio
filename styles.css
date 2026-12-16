@@ -684,6 +684,7 @@ main {
   }
 
   .data-table tr {
+    width: auto;
     margin: 0.85rem;
     border: 1px solid var(--rule-hairline);
     border-radius: var(--radius-sm);
@@ -696,10 +697,12 @@ main {
     z-index: 2;
     background: var(--bg-paper);
     padding: 0.65rem 1rem;
+    text-align: center;
   }
 
   .data-table td {
     padding: 0.55rem 1rem;
+    text-align: center;
   }
 
   .data-table td::before {

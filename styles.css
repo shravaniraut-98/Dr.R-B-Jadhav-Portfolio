@@ -1486,12 +1486,12 @@ main.page-sliding-out-prev {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background: linear-gradient(180deg, var(--forest-mid) 0%, var(--forest-deep) 100%);
+  background: linear-gradient(180deg, #00d2eb 0%, #0097a7 100%);
   color: #ffffff;
-  border: 2px solid #00e5ff;
+  border: 2px solid #ffffff;
   border-radius: 50%;
   cursor: pointer;
-  box-shadow: 0 6px 18px rgba(0, 229, 255, 0.25);
+  box-shadow: 0 6px 18px rgba(0, 151, 167, 0.35);
   opacity: 0;
   visibility: hidden;
   transform: translateY(10px);
@@ -1507,7 +1507,7 @@ main.page-sliding-out-prev {
 
 .back-to-top:hover {
   background: var(--terracotta);
-  border-color: #00e5ff;
+  border-color: #ffffff;
 }
 
 @keyframes topBtnBounce {

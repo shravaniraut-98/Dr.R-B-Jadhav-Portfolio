@@ -349,7 +349,7 @@ document.addEventListener('DOMContentLoaded', () => {
       <div class="explore-dialog-header">
         <div>
           <div class="explore-dialog-meta" id="explore-dialog-meta"></div>
-          <h1 class="explore-dialog-title" id="explore-dialog-title"></h1>
+          <h2 class="explore-dialog-title" id="explore-dialog-title"></h2>
         </div>
         <button type="button" class="explore-dialog-close" aria-label="Close window" title="Exit" autofocus>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true">

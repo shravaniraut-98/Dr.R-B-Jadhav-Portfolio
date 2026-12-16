@@ -1777,3 +1777,27 @@ main.page-sliding-out-prev {
     grid-template-columns: 1fr;
   }
 }
+
+@media print {
+  .site-nav,
+  .nav-toggle,
+  .page-half-arrow,
+  .page-dots,
+  .back-to-top,
+  .print-cv-btn,
+  #next-quote-btn {
+    display: none !important;
+  }
+
+  body {
+    background: #fff;
+    color: #000;
+  }
+
+  .card,
+  .stat-box,
+  .quote-callout {
+    box-shadow: none;
+    break-inside: avoid;
+  }
+}

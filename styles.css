@@ -1486,12 +1486,12 @@ main.page-sliding-out-prev {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background: linear-gradient(180deg, #00d2eb 0%, #0097a7 100%);
+  background: linear-gradient(180deg, #a8d888 0%, #7cb358 100%);
   color: #ffffff;
   border: 2px solid #ffffff;
   border-radius: 50%;
   cursor: pointer;
-  box-shadow: 0 6px 18px rgba(0, 151, 167, 0.35);
+  box-shadow: 0 6px 18px rgba(124, 179, 88, 0.38);
   opacity: 0;
   visibility: hidden;
   transform: translateY(10px);
